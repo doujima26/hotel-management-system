@@ -13,9 +13,13 @@ Hệ thống giải quyết bốn vấn đề của khách sạn vừa và nhỏ
 
 Hệ thống phục vụ 4 vai trò: Khách hàng, Quản trị khách sạn, Nhân viên, Quản trị hệ thống (Super Admin).
 
+## Tài liệu báo cáo phân tích và thiết kế dự án
+
+- [Báo cáo phân tích và thiết kế dự án (PDF)](./11-Hoàng%20Hà%20Dũng-22010344-Đồ%20án%20tốt%20nghiệp-7-3-25%28N02%29.pdf)
+
 ## Kiến trúc
 
-```
+```text
 Next.js (Giao diện)  →  FastAPI (Máy chủ ứng dụng)  →  PostgreSQL (Cơ sở dữ liệu)
                               ↓
                     Endpoint → Service → Repository → Model
